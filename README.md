@@ -8,7 +8,8 @@ This end-to-end SQL portfolio project transforms a messy dataset of **12,575 ret
 
 - **Tools Used:** MySQL 8.0+, MySQL Workbench
 - **SQL Techniques:** Common Table Expressions (CTEs), Window Functions (`SUM() OVER`, `DENSE_RANK()`, `ROW_NUMBER()`), Two-Column Self Joins, Conditional Logic (`CASE WHEN`), Date Parsing (`STR_TO_DATE`), DDL Schema Management (`ALTER TABLE`), and Aggregations.
-- **Data Source:** [Retail Store Sales: Dirty for Data Cleaning (Kaggle)]([https://kaggle.com](https://www.kaggle.com/datasets/ahmedmohamed2003/retail-store-sales-dirty-for-data-cleaning))
+
+- **Data Source:** [Retail Store Sales: Dirty for Data Cleaning (Kaggle)](https://www.kaggle.com/datasets/ahmedmohamed2003/retail-store-sales-dirty-for-data-cleaning)
 
 ---
 
@@ -39,7 +40,7 @@ To preserve all 12,575 raw records without silent row drops during CSV import, n
 
 ---
 
-## 📊 Exploratory Data Analysis (`02_exploratory_analysis.sql`)
+## Exploratory Data Analysis (`02_exploratory_analysis.sql`)
 
 | # | Business Question | Key SQL Concepts Used |
 | :--- | :--- | :--- |
@@ -52,7 +53,7 @@ To preserve all 12,575 raw records without silent row drops during CSV import, n
 | **7** | Month-by-month revenue trend (`YYYY-MM`) with cumulative rolling revenue | CTE, `SUBSTRING()`, `SUM() OVER(ORDER BY ...)` |
 | **8** | #1 best-selling item inside each of the 8 product categories | CTE, `DENSE_RANK() OVER(PARTITION BY ...)` |
 
-### 💡 Key Takeaways
+### Key Takeaways
 - **Overall Performance:** Generated **\$1,552,071.00** across **12,575** transactions (**66,276** total units sold) from **25** unique customers, with an Average Order Value (AOV) of **\$129.65**.
 - **Top Category & Volume:** **Butchers** led total revenue at **\$208,118.00** (**13.41%** of overall sales).
 - **Discount & Basket Behavior:** **True** orders generated **\$524,443.50** in revenue, while **Large** baskets accounted for the largest share of spend (**\$1,017,581.50**).
