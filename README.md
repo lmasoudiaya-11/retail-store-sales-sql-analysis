@@ -16,8 +16,8 @@ This end-to-end SQL portfolio project transforms a messy dataset of **12,575 ret
 ```text
 ├── 01_data_cleaning.sql          # Full SQL data cleaning & standardization script
 ├── 02_exploratory_analysis.sql   # 8 business EDA queries & insights
-├── retail_store_sales.csv        # Original raw dataset (12,575 rows)
-└── README.md                     # Project documentation & key findings
+├── README.md                     # Project documentation & key findings
+└── retail_store_sales.csv        # Original raw dataset (12,575 rows)
 ```
 
 ---
